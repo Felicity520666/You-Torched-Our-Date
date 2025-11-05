@@ -1,0 +1,10 @@
+﻿I'm sorry, but errors were detected in your script. Please correct the
+errors listed below, and try again.
+
+
+File "game/script.rpy", line 157: expecting name after dot.
+    scene The end 10.05.46 AM with fade
+                        ^
+
+Ren'Py Version: Ren'Py 8.4.1.25072401
+Wed Nov  5 10:11:00 2025
